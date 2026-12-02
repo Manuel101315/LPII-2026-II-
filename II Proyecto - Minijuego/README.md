@@ -4,11 +4,6 @@
 Lenguaje de Programación II (C++) · Sección A · Lapso 2026-II
 IUP «Santiago Mariño» · Ingeniería de Sistemas
 
-| Integrante | Usuario de GitHub |
-|---|---|
-| [Nombre Apellido 1] | [@usuario1] |
-| [Nombre Apellido 2] | [@usuario2] |
-
 ---
 
 ## Descripción del proyecto
